@@ -1,0 +1,43 @@
+# === Build ===
+target/
+*.class
+*.jar
+*.war
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Logs ===
+*.log
+logs/
+
+# === Docker volumes ===
+mysql_data/
+keycloak_data/
+
+# === Env ===
+.env
+*.env.local
+
+# === Kilo (worktrees IA) ===
+.kilo/
+
+# === Node (frontend) ===
+node_modules/
+dist/
+build/
+.angular/
+
+# === Maven ===
+.mvn/wrapper/maven-wrapper.jar
+**/target/
