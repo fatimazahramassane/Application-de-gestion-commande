@@ -21,14 +21,6 @@ desktop.ini
 *.log
 logs/
 
-# === Docker volumes ===
-mysql_data/
-keycloak_data/
-
-# === Env ===
-.env
-*.env.local
-
 # === Kilo (worktrees IA) ===
 .kilo/
 
@@ -38,6 +30,9 @@ dist/
 build/
 .angular/
 
-# === Maven ===
+# === Maven wrapper ===
 .mvn/wrapper/maven-wrapper.jar
-**/target/
+
+# === Env ===
+.env
+*.env.local
